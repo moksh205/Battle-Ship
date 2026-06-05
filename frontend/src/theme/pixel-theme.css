@@ -1,0 +1,25 @@
+:root {
+  --font-ui: 'Trebuchet MS', 'Verdana', sans-serif;
+  --font-pixel: 'Courier New', monospace;
+  --bg-night: #02060d;
+  --bg-ocean: #071521;
+  --panel-deep: rgba(8, 22, 35, 0.92);
+  --panel-mid: rgba(14, 36, 55, 0.95);
+  --panel-soft: rgba(23, 56, 82, 0.92);
+  --line-bright: #67e8f9;
+  --line-soft: #1d4f73;
+  --text-main: #eff8ff;
+  --text-soft: #a5c9df;
+  --text-dim: #7aa4c2;
+  --gold: #facc15;
+  --gold-deep: #eab308;
+  --mint: #34d399;
+  --danger: #fb7185;
+  --danger-deep: #be123c;
+  --water-dark: #12334a;
+  --water-mid: #1d5b7d;
+  --water-light: #35a6d8;
+  --ship-dark: #44556a;
+  --ship-mid: #9aa6b2;
+  --ship-light: #d6dde4;
+}

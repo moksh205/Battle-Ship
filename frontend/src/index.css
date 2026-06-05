@@ -1,0 +1,78 @@
+@import './theme/pixel-theme.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-ui);
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at top, rgba(52, 211, 153, 0.12), transparent 20%),
+    radial-gradient(circle at bottom, rgba(103, 232, 249, 0.08), transparent 22%),
+    linear-gradient(180deg, var(--bg-night) 0%, var(--bg-ocean) 100%);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 16px 16px;
+  opacity: 0.4;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+#root {
+  width: min(1240px, 100%);
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.02;
+  color: var(--text-main);
+}
+
+h1 {
+  font-size: clamp(2.8rem, 7vw, 5.3rem);
+  letter-spacing: -0.07em;
+}
+
+h2 {
+  font-size: clamp(1.65rem, 4vw, 2.65rem);
+  letter-spacing: -0.05em;
+}
+
+h3 {
+  font-size: 1.05rem;
+}
+
+p {
+  color: var(--text-soft);
+  line-height: 1.55;
+}
